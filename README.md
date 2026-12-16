@@ -16,3 +16,11 @@ To improve my programming and problem-solving skills.
 
 ## Daily Progress
 I'll update this repository as I learn and practise new concepts.
+
+## Daily Progress
+
+- Day 1: Python Basics
+- Day 2: User Input, Type Conversion, Multiplication and F-Strings
+
+## My Goal
+Learning Python step by step through daily practice.
