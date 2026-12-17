@@ -1,26 +1,32 @@
 # Python-Learning-Journey
-My Daily Python Learning And Practice Journey
-## My Goal
-To improve my programming and problem-solving skills.
 
-## Topics Covered
+My daily Python learning and practice journey.
+
+## 🎯 My Goal
+To improve my programming, logical thinking and problem-solving skills through consistent practice.
+
+## 📚 Topics Covered
 - Python Basics
 - Variables
 - Data Types
 - Operators
+- Conditional Statements (`if`, `elif`, `else`)
+- User Input
+- Type Conversion
+- F-Strings
 
-## Tools Used
+## 🛠️ Tools Used
 - Python
 - Visual Studio Code
 - GitHub
 
-## Daily Progress
-I'll update this repository as I learn and practise new concepts.
+## 📅 Daily Progress
 
-## Daily Progress
+| Day | Topics Practiced |
+|---|---|
+| Day 1 | Python Basics |
+| Day 2 | User Input, Type Conversion, Multiplication and F-Strings |
+| Day 3 | Conditional Statements (`if`, `elif`, `else`) |
 
-- Day 1: Python Basics
-- Day 2: User Input, Type Conversion, Multiplication and F-Strings
-
-## My Goal
-Learning Python step by step through daily practice.
+## 🚀 Learning Journey
+I'll keep updating this repository as I learn and practise new Python concepts every day.
