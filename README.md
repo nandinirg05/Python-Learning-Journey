@@ -14,6 +14,8 @@ To improve my programming, logical thinking and problem-solving skills through c
 - User Input
 - Type Conversion
 - F-Strings
+- Loops (`for`, `while`)
+- range() function
 
 ## 🛠️ Tools Used
 - Python
@@ -27,6 +29,7 @@ To improve my programming, logical thinking and problem-solving skills through c
 | Day 1 | Python Basics |
 | Day 2 | User Input, Type Conversion, Multiplication and F-Strings |
 | Day 3 | Conditional Statements (`if`, `elif`, `else`) |
+| Day 4 | For Loops, While Loops, Range and Counting |
 
 ## 🚀 Learning Journey
 I'll keep updating this repository as I learn and practise new Python concepts every day.
