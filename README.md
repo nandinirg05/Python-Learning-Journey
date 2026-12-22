@@ -28,9 +28,10 @@ To improve my programming, logical thinking and problem-solving skills through c
 |---|---|
 | Day 1 | Python Basics |
 | Day 2 | User Input, Type Conversion, Multiplication and F-Strings |
-| Day 3 | Conditional Statements (`if`, `elif`, `else`) |
-| Day 4 | For Loops, While Loops, Range and Counting |
+| Day 3 | Conditional Statements (if, elif, else) |
+| Day 4 | For Loops, While Loops and Range |
 | Day 5 | Loop Practice – Counting, Even/Odd Numbers, Multiplication Tables and Sum |
+| Day 6 | For Loops with If Conditions, Modulus Operator and Logical Operators |
 
 ## 🚀 Learning Journey
 I'll keep updating this repository as I learn and practise new Python concepts every day.
