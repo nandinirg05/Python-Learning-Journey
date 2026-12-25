@@ -19,7 +19,8 @@ To improve my programming, logical thinking and problem-solving skills through c
 - Python Lists
 - List Methods
 - For Loops with Lists
-
+- Python Tuples
+- Python Sets
 ## 🛠️ Tools Used
 
 - Python
@@ -38,6 +39,9 @@ To improve my programming, logical thinking and problem-solving skills through c
 | Day 6 | Loops with Conditions |
 | Day 7 | Python Lists |
 | Day 8 | For Loops with Lists |
+| Day 9 | Python Tuples |
+| Day 10 | Python Sets |
+
 
 ## 🚀 Learning Journey
 
